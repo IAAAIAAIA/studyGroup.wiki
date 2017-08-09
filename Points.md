@@ -1,6 +1,7 @@
 | Date    | Alec | Kyle | Mathew | Matteo | Steffen | Thomas |  
 | ------- | :--: | :--: | :----: | :----: | :-----: | :----: |
 | Aug 15  |      |      |        |        |         |        |
+| Aug 22  |      |      |        |        |         |        |
 | Aug 29  |      |      |        |        |         |        |
 | Sep 05  |      |      |        |        |         |        |
 | Sep 12  |      |      |        |        |         |        |
