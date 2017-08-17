@@ -1,6 +1,8 @@
 # Wednesday, August 23rd
 ### Thomas’ Plans
 - Were going to go over word2vec in great detail.
+
+### Preparation
 - Watch all of **Lecture 2** and the first 38 minutes of **Lecture 3** (until GloVe).
 
 <details>
@@ -29,6 +31,8 @@
 
 ### Thomas’ Plans
 - We're mainly going to go over logistics.
+
+### Preparation
 - Watch **Lecture 1**.
 
 ### Summary
@@ -45,6 +49,8 @@
 # Tuesday, Month 00th
 ### Person’s Plans
 - What are we going over?
+
+### Preparation
 - What should we do to prepare?
 
 <details>
@@ -52,9 +58,9 @@
 <p>
 
 ### Homework/Participation
-- **[1pt]** You have three points per person to allocate.
-- **[1pt]** You can split them up however you want between homework and participation.
-- **[1pt]** Try to make objective tasks and remember that lotteries are meant to tax the poor.
+- [1pt] You have three points per person to allocate.
+- [1pt] You can split them up however you want between homework and participation.
+- [1pt] Try to make objective tasks and remember that lotteries are meant to tax the poor.
 - Due: Month 0th @ 0pm
 
 ### Summary
