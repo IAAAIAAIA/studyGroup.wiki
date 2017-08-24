@@ -1,18 +1,18 @@
-# Wednesday, August 23rd
-### Thomas’ Plans
-- Were going to go over word2vec in great detail.
+# Wednesday, August 30th
+### Kyle’s Plans
+- What are we going over?
 
 ### Preparation
-- Watch all of **Lecture 2** and the first 38 minutes of **Lecture 3** (until GloVe).
+- What should we do to prepare?
 
 <details>
 <summary>Post-meeting</summary>
 <p>
 
 ### Homework/Participation
-- **[1pt]** You have three points per person to allocate.
-- **[1pt]** You can split them up however you want between homework and participation.
-- **[1pt]** Try to make objective tasks and remember that lotteries are meant to tax the poor.
+- [1pt] You have three points per person to allocate.
+- [1pt] You can split them up however you want between homework and participation.
+- [1pt] Try to make objective tasks and remember that lotteries are meant to tax the poor.
 - Due: Month 0th @ 0pm
 
 ### Summary
@@ -21,10 +21,30 @@
 </p>
 </details>
 
-
 <br />
 
 # Archive
+<details>
+<summary>Wednesday, August 23rd</summary>
+<p>
+
+### Thomas’ Plans
+- Were going to go over word2vec in great detail.
+
+### Preparation
+- Watch all of **Lecture 2** and the first 38 minutes of **Lecture 3** (until GloVe).
+
+### Homework/Participation
+- **[3pt]** The first two people to finish assignment 1.
+- **[2pt]** The next three people to finish assignment 1.
+- **[1pt]** The remaining people.
+- Due: September 20th @ 8pm
+
+### Summary
+- We bumbled our way through describing word2vec.
+- The aerial lab didn't seem like the best environment, so I need to talk to McFall. John is likely going to stay in Georgia, so that's pretty cool.
+</p>
+</details>
 <details>
 <summary>Wednesday, August 16th</summary>
 <p>
