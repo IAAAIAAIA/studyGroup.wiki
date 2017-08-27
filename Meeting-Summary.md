@@ -1,28 +1,3 @@
-# Wednesday, August 30th
-### Kyle’s Plans
-- What are we going over?
-
-### Preparation
-- What should we do to prepare?
-
-<details>
-<summary>Post-meeting</summary>
-<p>
-
-### Homework/Participation
-- [1pt] You have three points per person to allocate.
-- [1pt] You can split them up however you want between homework and participation.
-- [1pt] Try to make objective tasks and remember that lotteries are meant to tax the poor.
-- Due: Month 0th @ 0pm
-
-### Summary
-- What did we go over?
-- What notable events occurred? What do you think worked? What didn’t work?
-</p>
-</details>
-
-<br />
-
 # Archive
 <details>
 <summary>Wednesday, August 23rd</summary>
