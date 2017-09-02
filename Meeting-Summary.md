@@ -1,5 +1,26 @@
 # Archive
 <details>
+<summary>Monday, August 28th</summary>
+<p>
+
+### Kyle’s Plans
+- We are going to be talking more about word vectors, how to train them, and how to evaluate them.
+
+### Preparation
+- Have watched lectures 2 and 3
+
+### Homework/Participation
+- [1pt] Attendance 
+- [2pt] Adjust some hyperparameters for the word vectors implementation in assignment 1 and create a graph.
+- Due: September 18th @ 8pm
+
+### Summary
+- Went over lectures 2 and 3
+</p>
+</details>
+
+
+<details>
 <summary>Wednesday, August 23rd</summary>
 <p>
 
@@ -13,13 +34,15 @@
 - **[3pt]** The first two people to finish assignment 1.
 - **[2pt]** The next three people to finish assignment 1.
 - **[1pt]** The remaining people.
-- Due: September 20th @ 8pm
+- Due: September 18th @ 8pm
 
 ### Summary
 - We bumbled our way through describing word2vec.
 - The aerial lab didn't seem like the best environment, so I need to talk to McFall. John is likely going to stay in Georgia, so that's pretty cool.
 </p>
 </details>
+
+
 <details>
 <summary>Wednesday, August 16th</summary>
 <p>
