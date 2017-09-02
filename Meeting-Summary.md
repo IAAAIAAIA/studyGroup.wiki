@@ -12,7 +12,7 @@
 ### Homework/Participation
 - [1pt] Attendance 
 - [2pt] Adjust some hyperparameters for the word vectors implementation in assignment 1 and create a graph.
-- Due: September 18th @ 8pm
+- Due: September 25th @ 8pm
 
 ### Summary
 - Went over lectures 2 and 3
