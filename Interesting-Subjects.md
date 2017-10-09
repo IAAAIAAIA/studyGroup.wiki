@@ -26,3 +26,5 @@
 ## Probabilistic Graphical Models
 ## Temporal-Difference Learning
 ## Swarm Models
+## Restricted Boltzmann Machines
+## Variational Autoencoders
