@@ -25,3 +25,4 @@
 [Synthetic Gradients](https://iamtrask.github.io/2017/03/21/synthetic-gradients/)
 ## Probabilistic Graphical Models
 ## Temporal-Difference Learning
+## Swarm Models
