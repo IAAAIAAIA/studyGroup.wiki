@@ -4,7 +4,9 @@
 - Seriously, check out those lectures. The first link starts from the point where he talks about gated recurrent nets. And the cs231n lecture is **fantastic**!
 
 ### The Quest
-* [⚔️ Link to your quest 🐲 ](https://github.com/spro/practical-pytorch/blob/master/char-rnn-generation/char-rnn-generation.ipynb)  
+* [⚔️ Link to your quest 🐲 ](https://github.com/spro/practical-pytorch/blob/master/char-rnn-generation/char-rnn-generation.ipynb)
+    * Choose the shakespere dataset, or a custom one if you are elite 🕶  
+    * May the best charRNN win!
 - [1pt] You get one point for attending and being an awesome person!
 - [1pt] You get one point for doing the quest!
 - [1pt] You get another point for doing the quest!
