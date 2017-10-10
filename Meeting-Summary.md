@@ -59,6 +59,28 @@
 </p>
 </details>
 
+<details>
+<summary>9 Oct 2017</summary>
+<p>
+
+### Materials:
+- Go over the [224n video](https://youtu.be/QuELiw8tbx8?t=41m4s) on gated recurrent nets
+- Also, flash back to cs231n: check out [this lecture](https://youtu.be/yCC09vCHzF8).
+- Seriously, check out those lectures. The first link starts from the point where he talks about gated recurrent nets. And the cs231n lecture is **fantastic**!
+
+### Homework/Participation
+* [⚔️ Link to your quest 🐲 ](https://github.com/spro/practical-pytorch/blob/master/char-rnn-generation/char-rnn-generation.ipynb)  
+- [1pt] You get one point for attending and being an awesome person!
+- [1pt] You get one point for doing the homework!
+- [1pt] You get another point for doing the homework!
+- Due: October 16th @ 8:00pm
+
+### Summary
+- We went over how gated nets are awesome because they improve training stability!
+- We went over how char-RNN is **Awesome!**
+
+</p>
+</details>
 
 <details>
 <summary>Template</summary>
